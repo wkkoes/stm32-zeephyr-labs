@@ -1,0 +1,19 @@
+# Zephyr build artifacts
+/build/
+
+# Zephyr workspaces and dependencies
+/.west/
+/modules/
+/zephyr/
+
+# Editor and OS files
+.vscode/
+.idea/
+*.swp
+*.swo
+.DS_Store
+Thumbs.db
+
+# Logs and local output
+*.log
+*.jlink
